@@ -1,9 +1,10 @@
 #include <iostream>
+
 int main()
 {
 	using std::cin;
 	using std::cout;
-	int playerChoice;
+	int playerChoice{};
 
 	cout << "========================\n";
 	cout << "   ROCK PAPER SCISSORS  \n";
